@@ -1,0 +1,3 @@
+2024-11-26 15:14:20 INFO  DBConfig:42 - Database Connected Successfully ..
+2024-11-26 15:14:20 DEBUG HousePricePrediction:29 - Main Method Started..
+StateService,CityService and AmenityService Created ...
